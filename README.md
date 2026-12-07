@@ -3,26 +3,23 @@
 <p align="center">
 
 ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
 ![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo)
-
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
 
 </p>
 
 ---
 
-## 📖 Overview
+# 📖 Overview
 
 Smart Campus is a cross-platform mobile application developed as my graduation project.
 
-The application simplifies campus services by providing dedicated student and instructor portals, making attendance tracking and university services more efficient.
+The application streamlines university services by providing dedicated portals for students and instructors, making attendance tracking and campus management more efficient through a modern mobile experience.
 
 ---
 
-## ✨ Features
+# ✨ Features
 
 - 🔐 Firebase Authentication
 - 👨‍🎓 Student Portal
@@ -33,56 +30,100 @@ The application simplifies campus services by providing dedicated student and in
 
 ---
 
-## 🛠 Tech Stack
+# 📸 Screenshots
 
-<p>
+<p align="center">
+  <img src="images/img1.png" width="220"/>
+  <img src="images/img2.png" width="220"/>
+  <img src="images/img3.png" width="220"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=react,firebase,js"/>
+<p align="center">
+  <img src="images/img4.png" width="220"/>
+  <img src="images/img5.png" width="220"/>
+  <img src="images/img6.png" width="220"/>
+</p>
+
+---
+
+# 🛠 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=react,firebase,nodejs,js"/>
 
 </p>
 
+### Mobile
 - React Native
 - Expo
+
+### Backend
 - Express.js
+
+### Database & Authentication
 - Firebase
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
-```
+```text
 Smart Campus
 │
-├── Frontend
+├── apps/
+│   ├── mobile
+│   └── backend
 │
-├── Backend
+├── docs/
 │
-├── Firebase
+├── images/
 │
-└── Assets
+├── packages/
+│
+└── README.md
 ```
 
 ---
 
-## 🚀 Future Improvements
+# 🚀 Getting Started
 
-- Push Notifications
+```bash
+git clone https://github.com/Lelyan-Mustafa/smart-campus.git
+```
 
-- Course Registration
+Install dependencies
 
-- Academic Calendar
+```bash
+npm install
+```
 
-- Campus Maps
+Run the application
 
-- Event Management
+```bash
+npx expo start
+```
 
 ---
 
-## 👩‍💻 Author
+# 🚀 Future Improvements
 
-Lelyan Mustafa
+- 🔔 Push Notifications
+- 📝 Course Registration
+- 📅 Academic Calendar
+- 🗺️ Interactive Campus Maps
+- 🎉 Events Management
+
+---
+
+# 👩‍💻 Author
+
+**Lelyan Mustafa**
 
 Software Engineer
 
-LinkedIn:
+📧 fedaalelyan@gmail.com
+
+💼 LinkedIn
+
 https://www.linkedin.com/in/lelyan-mustafa-26b248366
